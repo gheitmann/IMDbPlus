@@ -1,33 +1,33 @@
 # IMDbPlus
 
-IMDb+ Scraper fuer MediaPortal 1.39 / Moving Pictures (x86 + x64)
+IMDb+ scraper for MediaPortal 1.39 / Moving Pictures (x86 + x64)
 
-Portierung auf **MediaPortal 1.39**, gebaut fuer **x86 und x64**. Die
-Plugin-DLL ist AnyCPU und laeuft in beiden Clients.
+Ported to **MediaPortal 1.39** and built for **x86 and x64**. The plugin assembly
+is AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Fertiges Paket: `dist/IMDBPlus-v2.1.0.581.mpe1` — in der MediaPortal Configuration unter
-*Extensions → Datei → Paket installieren* auswaehlen.
+Ready-made package: `dist/IMDBPlus-v2.1.0.581.mpe1` - install it from MediaPortal Configuration via
+*Extensions -> File -> Install package*.
 
-## Build
+Do not use the online catalogue tile for this plugin: it still offers the old
+upstream build, which is not MediaPortal 1.39 compatible.
 
-Voraussetzungen: Visual Studio Build Tools (MSBuild) und die installierte
-MediaPortal-1.39 (`C:\Program Files\Team MediaPortal\MediaPortal` bzw. die
-x86-Installation).
+## Building
+
+Requirements: Visual Studio Build Tools (MSBuild) and a MediaPortal 1.39
+installation (use the x64 program folder for the 64-bit client, the x86
+installation path for the 32-bit client).
 
 ```
 msbuild IMDb+/IMDb+.csproj /t:Rebuild /p:Configuration=Release /p:Platform=AnyCPU ^
   /p:MediaPortalInstallPath="C:\Program Files\Team MediaPortal\MediaPortal\"
 ```
 
-Die Referenzen im Projekt zeigen auf die 1.39-Assemblies; fuer den x86-Client
-denselben Befehl mit dem x86-Installationspfad.
+## Status
 
-## Stand
+* builds against MediaPortal 1.39 (Release) with 0 errors
+* loads in both the x86 and the x64 MediaPortal 1.39 test client
+* package validated structurally and installed headless via MpeCore
 
-* gebaut gegen 1.39 (Release), 0 Fehler
-* im portablen 1.39-Testclient (x86 und x64) geladen
-* Paket strukturell geprueft und headless installiert
-
-Herkunft und Lizenz: siehe `NOTICE.md`.
+Origin and licence: see `NOTICE.md`.
