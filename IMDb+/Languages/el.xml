@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+  <!--A-->
+  <!--B-->
+  <!--C-->
+  <string name="Cancel">Άκυρο</string>
+  <!--D-->
+  <!--E-->
+  <!--F-->
+  <!--G-->
+  <!--H-->
+  <!--I-->
+  <!--K-->
+  <!--J-->
+  <!--L-->
+  <!--M-->
+  <string name="MultiSelectDialog">Πολλαπλής διάλογος Επιλογής</string>
+  <!--N-->
+  <string name="No">Όχι</string>
+  <!--O-->
+  <!--P-->
+  <!--R-->
+  <!--S-->
+  <!--T-->
+  <!--U-->
+  <!--V-->
+  <!--W-->
+  <!--Y-->
+  <string name="Yes">Ναι</string>
+</resources>

@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+  <!--A-->
+  <string name="AddForeignTitle">Adicionar o título estrangeiro</string>
+  <!--B-->
+  <string name="BoolOn">Ligado</string>
+  <string name="BoolOff">Desligar</string>
+  <!--C-->
+  <string name="Cancel">Cancelar</string>
+  <string name="CountryFilter">Avançado: Filtro por país</string>
+  <!--D-->
+  <string name="DefaultDescription">Selecione qualquer uma das opções acima e uma explicação mais detalhada será mostrado aqui.</string>
+  <!--E-->
+  <!--F-->
+  <string name="First">Primeiro</string>
+  <string name="FixMissingSummary">Criar sinopse quando esta não existir</string>
+  <string name="ForceIMDbPlus">Forçar IMDb+</string>
+  <string name="ForeignTitleFirst">Iniciar o título com  nome estrangeiro primeiro</string>
+  <!--G-->
+  <!--H-->
+  <!--I-->
+  <string name="IMDbMetaScore">Metacritics MetaScore</string>
+  <string name="IMDbScore">Resultado IMDb</string>
+  <string name="IMDbInfo">IMDb+ Info</string>
+  <string name="InfoPluginVersion">Versão do Plugin: v{0}</string>
+  <string name="InfoScraperAuthor">Autor do Scraper: {0}</string>
+  <string name="InfoScraperVersion">Versão do Scraper: v{0}</string>
+  <string name="InfoScraperPriority">Prioridade do Scraper: {0}</string>
+  <string name="InfoScraperPublished">Scraper Publicado: {0}</string>
+  <string name="InfoScraperLastUpdateCheck">Verificação da ultima atualização do scraper: {0}</string>
+  <string name="InfoMoviesIMDbPlusPrimary">Filmes que usam o scraper do IMDb+ 
+como fonte: {0}</string>
+  <string name="InfoMoviesOtherPlusPrimary">Filmes que usam um scraper diferente: {0}</string>
+  <string name="InfoReplacementsVersion">Versão substituída: v{0}</string>
+  <string name="InfoReplacementsPublished">Publicação substituída: {0}</string>
+  <string name="InfoReplacementEntries">Entradas substituídas: {0}</string>
+  <string name="InfoCustomReplacementEntries">Entradas substituídas 
+(personalizadas): {0}</string>
+  <string name="IntervalSixHours">6 Horas</string>
+  <string name="IntervalTwelveHours">12 Horas</string>
+  <string name="IntervalTwentyFourHours">24 Horas</string>
+  <string name="IntervalTwoDays">2 Dias</string>
+  <string name="IntervalThreeDays">3 Dias</string>
+  <string name="IntervalFourDays">4 Dias</string>
+  <string name="IntervalSevenDays">7 Dias</string>
+  <!--K-->
+  <!--J-->
+  <!--L-->
+  <string name="LastScraperUpdate">Ultima verificação do scraper</string>
+  <string name="LanguageFilter">Avançado: Filtro linguístico</string>
+  <string name="LongSummary">Usar resumos longos podem conter revelações importantes sobre o final do filme</string>
+  <!--M-->
+  <string name="MinIMDbVotes">Quantidade mínima de votos necessários no IMDb</string>
+  <string name="MultiSelectDialog">Multi-Select Dialog</string>
+  <!--N-->
+  <string name="No">Não</string>
+  <string name="NumberOfMovies">{0}/{1} Filmes</string>
+  <string name="NumberOfMovies2">{0} Filmes</string>
+  <string name="NullSource">Nenhuma fonte, mas pode usar o IMDb-ID</string>
+  <!--O-->
+  <string name="OneWriterDirector">Limitar importação a um autor e director</string>
+  <string name="OriginalTitle">Use o título original do filme</string>
+  <!--P-->
+  <!--R-->
+  <string name="Ratings">Classificação Inglêsa/Sistema de Certificação</string>
+  <string name="RatingsHeader">Select Rating System</string>
+  <string name="Rating01">EUA</string>
+  <string name="Rating02">Reino Unido</string>
+  <string name="Rating03">Canadá (Alberta)</string>
+  <string name="Rating04">Canadá (Columbia Britânica)</string>
+  <string name="Rating05">Canadá (Manitoba)</string>
+  <string name="Rating06">Canadá (Nova Escocia)</string>
+  <string name="Rating07">Canadá (Ontario)</string>
+  <string name="Rating08">Canadá (Quebec)</string>
+  <string name="Rating09">Austrália</string>
+  <string name="Rating10">Nova Zelândia</string>
+  <string name="RefreshMovies">Atualizar filmes</string>
+  <string name="RefreshingMovies">Atualizando os filmes</string>
+  <string name="RefreshCancel">Cancelar atualização</string>
+  <string name="RefreshMovieStatus">Atualizando {0}/{1} Filmes: {2}%</string>
+  <string name="RefreshAllFields">Atualizar todos os campos</string>
+  <string name="RemoveFirstRoman">Remover algarismo romano do primeiro filme</string>
+  <string name="RenameTitles">Renomeie títulos, para que as séries sejam agrupadas</string>
+  <string name="RottenMeter">RottenTomatoes TomatoMeter</string>
+  <string name="RottenAverage">Media do RottenTomatoes</string>
+  <string name="RottenTopCritics">Melhores criticas do RottenTomatoes</string>
+  <string name="Resume">(Resumo)</string>
+  <!--S-->
+  <string name="ScraperOptionsTitle">Opções do scraper do IMDb+</string>
+  <string name="SecondaryDetails">Obter informação adicional no seguinte idioma</string>
+  <string name="SecondaryDetailsHeader">Idioma secundario</string>
+  <string name="SecondaryLanguage01">Inglês</string>
+  <string name="SecondaryLanguage02">Alemão</string>
+  <string name="SecondaryLanguage03">Espanhol</string>
+  <string name="SecondaryLanguage04">Francês</string>
+  <string name="SecondaryLanguage05">Italiano</string>
+  <string name="SecondaryLanguage06">Portugues</string>
+  <string name="SecondaryLanguage07">Sueco</string>
+  <string name="SecondaryLanguage08">Islandês</string>
+  <string name="SecondaryLanguage09">Holandês</string>
+  <string name="SecondarySummary">Alternativa em Inglês se o sumario não existir noutra lingua</string>
+  <string name="SecondaryEnglishTitle">Titulo secundário em Inglês</string>
+  <string name="SingleScore">Sistema de classificação única pontuação</string>
+  <string name="SpecialEditions">Edições especiais e suporte de renomeação</string>
+  <string name="SettingPluginEnabledName"> Ligar Plugin</string>
+  <string name="SettingPluginEnabledDescription">Ligar / Desligar esta configuração para controlar se Plugin IMDb é carregado com o MediaPortal.</string>
+  <string name="SettingListedHomeName">Listados em Home</string>
+  <string name="SettingListedHomeDescription">Ativar esta configuração para o plugin do IMDb aparecer nos principais itens no menu da Página Principal.</string>
+  <string name="SettingListedPluginsName">Listado em \"My Plugins\"</string>
+  <string name="SettingListedPluginsDescription">Ativar esta configuração para o plugin do IMDb aparecer na janela \"My plugin\".</string>
+  <string name="SettingsSyncIntervalName">Numero de horas até a próxima atualização</string>
+  <string name="SettingsSyncIntervalDescription">Esta configuração controla a frequência com  que o plugin irá fazer uma verificação on-line do scraper de script e da base de dados.</string>
+  <string name="SettingsSyncOnStartupName">Verificar se há atualizações no arranque</string>
+  <string name="SettingsSyncOnStartupDescription">Esta configuração irá forçar o plugin a fazer uma verificação on-line por um script do scraper e pela base de dados atualizado e substituições de cada vez que iniciar o  MediaPortal.</string>
+  <string name="SettingsDisableNotificationsName">Desligar notificações</string>
+  <string name="SettingsDisableNotificationsDescription">Esta configuração permite que você desative as notificações aquando as atualizações do scraper foram aplicadas no seu sistema.</string>
+  <string name="SelectSources">Selecione Fontes para converter para o IMDb+</string>
+  <string name="StartsWith">Começar com {0}</string>
+  <string name="SelectAlphas">Selecionar filmes começados com...</string>
+  <!--T-->
+  <!--U-->
+  <string name="UkRating">Títulos Inglês-Inglês</string>
+  <string name="UpdatedScraperScript">MovingPictures foi atualizado com o  script do scraper do IMDb+ v{0}</string>
+  <string name="Update">Atualizar</string>
+  <string name="UpdateAll">Atualizar tudo</string>
+  <string name="UpdateReplacementOnly">Atualizar apenas as substituições</string>
+  <string name="UpdateAlphas">Atualizar filmes começados com...</string>
+  <!--V-->
+  <!--W-->
+  <!--Y-->
+  <string name="Yes">Sim</string>
+</resources>

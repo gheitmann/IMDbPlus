@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+  <!--A-->
+  <string name="AddForeignTitle">Bæta við erlendum titli</string>
+  <!--B-->
+  <string name="BoolOn">Á</string>
+  <string name="BoolOff">Af</string>
+  <!--C-->
+  <string name="Cancel">Hætta við</string>
+  <string name="CountryFilter">Ítarlegt: Landasíun</string>
+  <!--D-->
+  <string name="DefaultDescription">Merkið einhverja ofantalda möguleika og ítarupplýsingar verða birtar hér.</string>
+  <!--E-->
+  <!--F-->
+  <string name="First">Fyrst</string>
+  <string name="FixMissingSummary">Lýsingar frá notendum verði notaðar í söguþráð þar sem það hann er auður</string>
+  <string name="ForceIMDbPlus">Virkja IMDb+</string>
+  <string name="ForeignTitleFirst">Byrja á erlendum titli</string>
+  <!--G-->
+  <!--H-->
+  <!--I-->
+  <string name="IMDbMetaScore">Metacritics MetaScore</string>
+  <string name="IMDbScore">IMDb einkunnagjöf</string>
+  <string name="IMDbInfo">IMDb+ upplýsingar</string>
+  <string name="InfoPluginVersion">Útgáfunúmer viðbóta: v{0}</string>
+  <string name="InfoScraperAuthor">Höfundur sköfunar: {0}</string>
+  <string name="InfoScraperVersion">Útgáfa sköfunar: v{0}</string>
+  <string name="InfoScraperPriority">Forgangur sköfunar: {0}</string>
+  <string name="InfoScraperPublished">Sköfun birt: {0}</string>
+  <string name="InfoScraperLastUpdateCheck">Síðasta athugun á uppfærslu á skafara: {0}</string>
+  <string name="InfoMoviesIMDbPlusPrimary">Kvikmyndir sem nota IMDb+ sem skafara: {0}</string>
+  <string name="InfoMoviesOtherPlusPrimary">Kvikmyndir sem nota annan skafara: {0}</string>
+  <string name="InfoReplacementsVersion">Endurnefningarútgáfa: v{0}</string>
+  <string name="InfoReplacementsPublished">Endurnefningar birt: {0}</string>
+  <string name="InfoReplacementEntries">Fjöldi endurnefninga: {0}</string>
+  <string name="InfoCustomReplacementEntries">Fjöldi endurnefninga (Eigin): {0}</string>
+  <string name="IntervalSixHours">6 stundir</string>
+  <string name="IntervalTwelveHours">12 stundir</string>
+  <string name="IntervalTwentyFourHours">24 stundir</string>
+  <string name="IntervalTwoDays">2 dagar</string>
+  <string name="IntervalThreeDays">3 dagar</string>
+  <string name="IntervalFourDays">4 dagar</string>
+  <string name="IntervalSevenDays">7 dagar</string>
+  <!--K-->
+  <!--J-->
+  <!--L-->
+  <string name="LastScraperUpdate">Síðasta uppfærsla sköfunar</string>
+  <string name="LanguageFilter">Ítarlegra: Tungumálasía</string>
+  <string name="LongSummary">Að nota ítarlýsingu getur spillt fyrir þér (of mikið uppgefið)</string>
+  <!--M-->
+  <string name="MinIMDbVotes">Lágmarks fjöldi af IMDb atkvæðum</string>
+  <string name="MultiSelectDialog">Multi-Select Dialog</string>
+  <!--N-->
+  <string name="No">Nei</string>
+  <string name="NumberOfMovies">{0}/{1} kvikmyndir</string>
+  <string name="NumberOfMovies2">{0} kvikmyndir</string>
+  <string name="NullSource">Engin sköfun, en nothæft IMDb-kenni</string>
+  <!--O-->
+  <string name="OneWriterDirector">Takmarka innflutning á aðeins einum handritshöfundi og leikstjóra</string>
+  <string name="OriginalTitle">Nota upprunalegan kvikmyndatitil</string>
+  <!--P-->
+  <!--R-->
+  <string name="Ratings">English Rating/Certification System</string>
+  <string name="RatingsHeader">Veljið tegund aldurstakmarkana</string>
+  <string name="Rating01">Bandaríkin</string>
+  <string name="Rating02">Bretland</string>
+  <string name="Rating03">Kanada (Alberta)</string>
+  <string name="Rating04">Kanada (Breska Kolumbía)</string>
+  <string name="Rating05">Kanada (Manitoba)</string>
+  <string name="Rating06">Kanada (Nova Scotia)</string>
+  <string name="Rating07">Kanada (Ontario)</string>
+  <string name="Rating08">Kanada (Quebec)</string>
+  <string name="Rating09">Ástralía</string>
+  <string name="Rating10">Nýja Sjáland</string>
+  <string name="RefreshMovies">Endurstilla kvikmyndir</string>
+  <string name="RefreshingMovies">Endurstilli kvikmyndir</string>
+  <string name="RefreshCancel">Hætta við endurstillingu</string>
+  <string name="RefreshMovieStatus">Endurstilling {0}/{1} kvikmynda: {2}%</string>
+  <string name="RefreshAllFields">Endurstilla öll svæði</string>
+  <string name="RemoveFirstRoman">Eyða rómverskri tölu af fyrstu kvikmyndinni</string>
+  <string name="RenameTitles">Endurnefna titla svo að kvikmyndum er raðað saman</string>
+  <string name="RottenMeter">RottenTomatoes TomatoMeter</string>
+  <string name="RottenAverage">RottenTomatoes meðatals einkunnagjöf</string>
+  <string name="RottenTopCritics">RottenTomatoes aðal gagnrýnendur</string>
+  <string name="Resume">(Halda áfram)</string>
+  <!--S-->
+  <string name="ScraperOptionsTitle">IMDb+ sköfunarmöguleikar</string>
+  <string name="SecondaryDetails">Fá viðbótarupplýsingar fyrir eftirfarandi tungumál</string>
+  <string name="SecondaryDetailsHeader">Annað tungumál</string>
+  <string name="SecondaryLanguage01">Enska</string>
+  <string name="SecondaryLanguage02">Þýska</string>
+  <string name="SecondaryLanguage03">Spænska</string>
+  <string name="SecondaryLanguage04">Franska</string>
+  <string name="SecondaryLanguage05">Ítalska</string>
+  <string name="SecondaryLanguage06">Potúgalska</string>
+  <string name="SecondaryLanguage07">Sænska</string>
+  <string name="SecondaryLanguage08">Íslenska</string>
+  <string name="SecondaryLanguage09">Hollenska</string>
+  <string name="SecondarySummary">Enska notuð ef erlenda tungumálið er ekki til</string>
+  <string name="SecondaryEnglishTitle">Enskur undirtitill</string>
+  <string name="SingleScore">Nota staka einkunnagjöf</string>
+  <string name="SpecialEditions">Endurnefna sérstakar útgáfur</string>
+  <string name="SettingPluginEnabledName">Viðbætur virkt</string>
+  <string name="SettingPluginEnabledDescription">Virkja / óvirkja þennan möguleika á IMDb+ viðbætum ef notað með MediaPortal.</string>
+  <string name="SettingListedHomeName">Birt í Home</string>
+  <string name="SettingListedHomeDescription">Virkja þennan möguleika ef IMDb+ eigi að birtast í Home valmyndinni.</string>
+  <string name="SettingListedPluginsName">Birt í Viðbætum</string>
+  <string name="SettingListedPluginsDescription">Virkja þennan möguleika fyrir IMDb+ til að birtast í Viðbætur valmyndinni.</string>
+  <string name="SettingsSyncIntervalName">Fjöldi klukkustunda þangað til að athugað er með næstu uppfærslu</string>
+  <string name="SettingsSyncIntervalDescription">Þessi stilling athugar hve oft IMDb+ eigi að athuga á internetinu af nýrri útgáfu af sér.</string>
+  <string name="SettingsSyncOnStartupName">Athuga með uppfærslu í ræsingu MediaPortal</string>
+  <string name="SettingsSyncOnStartupDescription">Þessi stilling athugar með uppfærslu af sér á internetinu í ræsingu á MediaPortal.</string>
+  <string name="SettingsDisableNotificationsName">Óvirkja upplýsingar</string>
+  <string name="SettingsDisableNotificationsDescription">Þessi stilling leyfir þér að óvirkja upplýsingar um uppfærslur sem hafa verið settar inn.</string>
+  <string name="SelectSources">Velja sköfun sem á að IMDb+ á taka yfir og uppfæra</string>
+  <string name="StartsWith">Byrjar á {0}</string>
+  <string name="SelectAlphas">Velja kvikmyndir sem byrja á...</string>
+  <!--T-->
+  <!--U-->
+  <string name="UkRating">Bresk-ensk kvikmyndaheiti</string>
+  <string name="UpdatedScraperScript">MovingPictures hefur verið uppfært með IMDb+ Scraper skriptinni v{0}</string>
+  <string name="Update">Uppfæra</string>
+  <string name="UpdateAll">Uppfæra allt</string>
+  <string name="UpdateReplacementOnly">Uppfæra aðeins endurnefningar</string>
+  <string name="UpdateAlphas">Uppfæra kvikmyndir, byrja á...</string>
+  <!--V-->
+  <!--W-->
+  <!--Y-->
+  <string name="Yes">Já</string>
+</resources>
