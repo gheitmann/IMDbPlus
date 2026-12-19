@@ -158,6 +158,14 @@ namespace IMDb
             }
         }
 
+        [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+        private void InitializeOptionalMovingPicturesIntegration()
+        {
+            IMDbPlusSource = DBSourceInfo.GetFromScriptID(IMDbPlusScriptId);
+            SetIMDbProperties();
+            SetMovieRefreshProperties(null, -1, -1, true);
+        }
+
         /// <summary>
         /// Starting Point
         /// </summary>
@@ -174,15 +182,17 @@ namespace IMDb
             // Init Extension Settings
             extensionSettings.Init();
             
-            // Get IMDb+ Data Provider
-            IMDbPlusSource = DBSourceInfo.GetFromScriptID(IMDbPlusScriptId);
-            SetIMDbProperties();
+            try
+            {
+                InitializeOptionalMovingPicturesIntegration();
+            }
+            catch (Exception ex)
+            {
+                Logger.Info("IMDb+: optional MovingPictures integration is unavailable: {0}", ex.GetType().Name);
+            }
 
             // Get Replacements and set properties
             SetReplacementProperties();
-
-            // Init refresh properties
-            SetMovieRefreshProperties(null, -1, -1, true);
 
             // start update timer, passing along configured parameters
             // add small 3sec delay if syncing on startup.
