@@ -159,6 +159,15 @@ namespace IMDb
         }
 
         [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+        private void PromptScraperPositioning()
+        {
+            if (GUIUtils.ShowYesNoDialog("IMDb+", Translation.ScraperNotFirstPrompt, true))
+            {
+                ScraperScriptPositioning(ref IMDbPlusSource);
+            }
+        }
+
+        [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
         private void InitializeOptionalMovingPicturesIntegration()
         {
             IMDbPlusSource = DBSourceInfo.GetFromScriptID(IMDbPlusScriptId);
@@ -308,10 +317,7 @@ namespace IMDb
             }
             if (scraperFirst == false && !PluginSettings.SkipWarningDlg && !PluginSettings.DisableNotifications)
             {
-                if (GUIUtils.ShowYesNoDialog("IMDb+", Translation.ScraperNotFirstPrompt, true))
-                {
-                    ScraperScriptPositioning(ref IMDbPlusSource);
-                }
+                PromptScraperPositioning();
             }
 
             base.OnPageLoad();
@@ -1031,7 +1037,7 @@ namespace IMDb
             if (forceIMDbPlusButton == null) return;
 
             // if no applicable sources disable
-            if (IMDbPlusSource == null)
+            if (!IsOptionalIntegrationAvailable())
             {
                 Logger.Debug("IMDb+ source not installed!");
                 GUIUtils.SetProperty("#IMDb.ForceIMDbPlus.Visible", "false", false);
