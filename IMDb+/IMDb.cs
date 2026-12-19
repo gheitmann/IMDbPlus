@@ -166,6 +166,25 @@ namespace IMDb
             SetMovieRefreshProperties(null, -1, -1, true);
         }
 
+        [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+        private bool ReadSourceField()
+        {
+            return IMDbPlusSource != null;
+        }
+
+        [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+        private bool IsOptionalIntegrationAvailable()
+        {
+            try
+            {
+                return ReadSourceField();
+            }
+            catch (Exception)
+            {
+                return false;
+            }
+        }
+
         /// <summary>
         /// Starting Point
         /// </summary>
@@ -198,7 +217,10 @@ namespace IMDb
             // add small 3sec delay if syncing on startup.
             int syncInterval = PluginSettings.SyncInterval * 60 * 60 * 1000;
             int startTime = GetSyncStartTime();
-            syncUpdateTimer = new Timer(new TimerCallback((o) => { CheckForUpdate(); }), null, startTime, syncInterval);
+            if (IsOptionalIntegrationAvailable())
+            {
+                syncUpdateTimer = new Timer(new TimerCallback((o) => { CheckForUpdate(); }), null, startTime, syncInterval);
+            }
 
             // listen to resume/standby events
             Microsoft.Win32.SystemEvents.PowerModeChanged += new Microsoft.Win32.PowerModeChangedEventHandler(SystemEvents_PowerModeChanged);
@@ -275,7 +297,16 @@ namespace IMDb
 
             // Check if scraper is first, if not
             // prompt user to change it
-            if (CheckIMDbScraperScriptPriorityIsFirst() == false && !PluginSettings.SkipWarningDlg && !PluginSettings.DisableNotifications)
+            bool? scraperFirst = true;
+            try
+            {
+                scraperFirst = CheckIMDbScraperScriptPriorityIsFirst();
+            }
+            catch (Exception ex)
+            {
+                Logger.Info("IMDb+: optional scraper priority check unavailable: {0}", ex.GetType().Name);
+            }
+            if (scraperFirst == false && !PluginSettings.SkipWarningDlg && !PluginSettings.DisableNotifications)
             {
                 if (GUIUtils.ShowYesNoDialog("IMDb+", Translation.ScraperNotFirstPrompt, true))
                 {
