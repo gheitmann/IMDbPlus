@@ -1,0 +1,249 @@
+{
+  "name": "IMDb+",
+  "id": "9d064213-0b4d-4cee-96a5-405812422b58",
+  "version": [
+    2,
+    1,
+    0,
+    582
+  ],
+  "author": "RoChess; 1.39 port by gheitmann",
+  "homepage": "https://github.com/gheitmann/IMDbPlus",
+  "forum_page": "http://forum.team-mediaportal.com/forums/imdb.554/",
+  "description": "IMDb+ scraper for Moving Pictures on MediaPortal 1.39",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/bin/Release/IMDb+.dll",
+      "dest": "%Plugins%\\Windows\\IMDb+.dll"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/de.xml",
+      "dest": "%Language%\\IMDb+\\de.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/en-US.xml",
+      "dest": "%Language%\\IMDb+\\en-US.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/es.xml",
+      "dest": "%Language%\\IMDb+\\es.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/is.xml",
+      "dest": "%Language%\\IMDb+\\is.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/nl.xml",
+      "dest": "%Language%\\IMDb+\\nl.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/pt-BR.xml",
+      "dest": "%Language%\\IMDb+\\pt-BR.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/pt.xml",
+      "dest": "%Language%\\IMDb+\\pt.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/sv.xml",
+      "dest": "%Language%\\IMDb+\\sv.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/fr.xml",
+      "dest": "%Language%\\IMDb+\\fr.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/it.xml",
+      "dest": "%Language%\\IMDb+\\it.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/ar.xml",
+      "dest": "%Language%\\IMDb+\\ar.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/bg.xml",
+      "dest": "%Language%\\IMDb+\\bg.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/ca.xml",
+      "dest": "%Language%\\IMDb+\\ca.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/cs.xml",
+      "dest": "%Language%\\IMDb+\\cs.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/da.xml",
+      "dest": "%Language%\\IMDb+\\da.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/el.xml",
+      "dest": "%Language%\\IMDb+\\el.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/et.xml",
+      "dest": "%Language%\\IMDb+\\et.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/fi.xml",
+      "dest": "%Language%\\IMDb+\\fi.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/he.xml",
+      "dest": "%Language%\\IMDb+\\he.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/hi.xml",
+      "dest": "%Language%\\IMDb+\\hi.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/hr.xml",
+      "dest": "%Language%\\IMDb+\\hr.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/hu.xml",
+      "dest": "%Language%\\IMDb+\\hu.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/id.xml",
+      "dest": "%Language%\\IMDb+\\id.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/ko.xml",
+      "dest": "%Language%\\IMDb+\\ko.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/ku.xml",
+      "dest": "%Language%\\IMDb+\\ku.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/lt.xml",
+      "dest": "%Language%\\IMDb+\\lt.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/nb.xml",
+      "dest": "%Language%\\IMDb+\\nb.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/no.xml",
+      "dest": "%Language%\\IMDb+\\no.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/pl.xml",
+      "dest": "%Language%\\IMDb+\\pl.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/ro.xml",
+      "dest": "%Language%\\IMDb+\\ro.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/ru.xml",
+      "dest": "%Language%\\IMDb+\\ru.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/sk.xml",
+      "dest": "%Language%\\IMDb+\\sk.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/sl.xml",
+      "dest": "%Language%\\IMDb+\\sl.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/sq.xml",
+      "dest": "%Language%\\IMDb+\\sq.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/sr.xml",
+      "dest": "%Language%\\IMDb+\\sr.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/tr.xml",
+      "dest": "%Language%\\IMDb+\\tr.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/uk.xml",
+      "dest": "%Language%\\IMDb+\\uk.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/vi.xml",
+      "dest": "%Language%\\IMDb+\\vi.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Languages/zh.xml",
+      "dest": "%Language%\\IMDb+\\zh.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Skin/Default/IMDb+.xml",
+      "dest": "%Skin%\\Default\\IMDb+.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Skin/Default/Media/hover_imdb+.png",
+      "dest": "%Skin%\\Default\\Media\\hover_imdb+.png"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Skin/DefaultWide/IMDb+.xml",
+      "dest": "%Skin%\\DefaultWide\\IMDb+.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Skin/DefaultWide/Media/hover_imdb+.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\hover_imdb+.png"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Skin/Default/DialogMultiSelect.xml",
+      "dest": "%Skin%\\Default\\DialogMultiSelect.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Skin/DefaultWide/DialogMultiSelect.xml",
+      "dest": "%Skin%\\DefaultWide\\DialogMultiSelect.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Skin/Default/Media/Logos/imdb+.png",
+      "dest": "%Skin%\\Default\\Media\\Logos\\imdb+.png"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/IMDb+/Skin/DefaultWide/Media/Logos/imdb+.png",
+      "dest": "%Skin%\\DefaultWide\\Media\\Logos\\imdb+.png"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/Rename dBase IMDb+ Scraper (Custom).xml",
+      "dest": "%Config%\\IMDb+\\Rename dBase IMDb+ Scraper (Custom).xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/Rename dBase IMDb+ Scraper.xml",
+      "dest": "%Config%\\IMDb+\\Rename dBase IMDb+ Scraper.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/Options IMDb+ Scraper.xml",
+      "dest": "%Config%\\IMDb+\\Options IMDb+ Scraper.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/Rename dBase IMDb+ Scraper (Base).xml",
+      "dest": "%Config%\\IMDb+\\Rename dBase IMDb+ Scraper (Base).xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/MPEI/Setting/extension_settings.xml",
+      "dest": "%Base%\\extension_settings.xml"
+    },
+    {
+      "local": "C:/Users/49152/AppData/Local/Temp/mp-audit/IMDbPlus/Scraper/IMDb+.Scraper.SVN.xml",
+      "dest": "%Config%\\IMDb+\\IMDb+.Scraper.SVN.xml"
+    },
+    {
+      "local": "IMDb+/Skin/Titan/IMDb+.xml",
+      "dest": "%Skin%\\Titan\\IMDb+.xml"
+    },
+    {
+      "local": "IMDb+/Skin/Titan/DialogMultiSelect.xml",
+      "dest": "%Skin%\\Titan\\DialogMultiSelect.xml"
+    },
+    {
+      "local": "IMDb+/Skin/Titan/Media/hover_imdb+.png",
+      "dest": "%Skin%\\Titan\\Media\\hover_imdb+.png"
+    },
+    {
+      "local": "IMDb+/Skin/Titan/Media/Logos/imdb+.png",
+      "dest": "%Skin%\\Titan\\Media\\Logos\\imdb+.png"
+    }
+  ]
+}

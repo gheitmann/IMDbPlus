@@ -644,6 +644,18 @@ namespace IMDb
 
         private void CheckForUpdate()
         {
+            try
+            {
+                CheckForUpdateCore();
+            }
+            catch (Exception ex)
+            {
+                Logger.Error("Automatic update check failed: {0}", ex.Message);
+            }
+        }
+
+        private void CheckForUpdateCore()
+        {
             Thread updateThread = new Thread(delegate(object obj)
             {
                 Logger.Info("Checking for scraper update");

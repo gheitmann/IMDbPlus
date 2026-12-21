@@ -7,7 +7,7 @@ is AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/IMDBPlus-v2.1.0.581.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/IMDBPlus-v2.1.0.582.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 Do not use the online catalogue tile for this plugin: it still offers the old
@@ -29,5 +29,6 @@ msbuild IMDb+/IMDb+.csproj /t:Rebuild /p:Configuration=Release /p:Platform=AnyCP
 * builds against MediaPortal 1.39 (Release) with 0 errors
 * loads in both the x86 and the x64 MediaPortal 1.39 test client
 * package validated structurally and installed headless via MpeCore
+* 2.1.0.582: wrap scheduled update check; include Titan skin in package
 
 Origin and licence: see `NOTICE.md`.
