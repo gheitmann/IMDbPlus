@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>31415</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#itemtext:#selectedindex / #itemcount #(L(496))</define>
+	<controls>
+		<import>common.time.xml</import>
+		<control>
+			<description>BackGround</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1366</width>
+			<height>768</height>
+			<colordiffuse>60ffffff</colordiffuse>
+			<texture>Background_moving.png</texture>
+		</control>
+		<control>
+			<description>Text Header</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>64</posX>
+			<posY>29</posY>
+			<label>#IMDb.Translation.ScraperOptionsTitle.Label</label>
+			<font>font16</font>
+			<align>left</align>
+			<textcolor>ffFFFFFF</textcolor>
+		</control>
+		<control>
+			<description>Plugin Logo</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>533</posY>
+			<width>245</width>
+			<height>293</height>
+			<texture>hover_imdb+.png</texture>
+		</control>
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<animation effect="fade" time="150">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+			<control>
+				<type>facadeview</type>
+				<id>50</id>
+				<animation effect="fade" time="250" delay="0">WindowClose</animation>
+				<control>
+					<description>listcontrol</description>
+					<type>listcontrol</type>
+					<id>50</id>
+					<posX>107</posX>
+					<posY>91</posY>
+					<height>299</height>
+					<width>1206</width>
+					<onleft>96742</onleft>
+					<onright>50</onright>
+					<scrollOffset>5</scrollOffset>
+					<itemWidth>21</itemWidth>
+					<itemHeight>21</itemHeight>
+					<IconXOff>21</IconXOff>
+					<IconYOff>11</IconYOff>
+					<textXOff>27</textXOff>
+					<textYOff>3</textYOff>
+					<textXOff2>0</textXOff2>
+					<textYOff2>5</textYOff2>
+					<textXOff3>80</textXOff3>
+					<textYOff3>11</textYOff3>
+					<font>font12</font>
+					<font2>font11</font2>
+					<font3>font10</font3>
+					<keepaspectratio>yes</keepaspectratio>
+					<spinPosX>11904</spinPosX>
+					<spinPosY>1413</spinPosY>
+					<spinCanFocus>no</spinCanFocus>
+					<spinColor>00ffffff</spinColor>
+					<suffix>|</suffix>
+				</control>
+			</control>
+		</control>
+		<control>
+			<description>Settings Counter</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1302</posX>
+			<posY>347</posY>
+			<label>#itemtext</label>
+			<font>font10</font>
+			<align>right</align>
+			<textcolor>ff888888</textcolor>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+			<animation effect="fade" time="250" delay="0">WindowOpen</animation>
+		</control>
+		<control>
+			<description>List Option Description</description>
+			<type>textboxscrollup</type>
+			<id>500</id>
+			<posX>256</posX>
+			<posY>389</posY>
+			<width>1067</width>
+			<height>341</height>
+			<font>font11</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<label>#IMDb.Option.Description</label>
+			<scrollStartDelaySec>4</scrollStartDelaySec>
+			<animation effect="fade" time="250" delay="0">WindowClose</animation>
+			<animation effect="fade" time="250" delay="0">WindowOpen</animation>
+		</control>
+		<control>
+			<type>actiongroup</type>
+			<description>action menu</description>
+			<defaultcontrol>96742</defaultcontrol>
+			<onexit>50</onexit>
+			<buttonX>0</buttonX>
+			<buttonY>-130</buttonY>
+			<buttonwidth>113</buttonwidth>
+			<buttonheight>768</buttonheight>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>Action_nofocus.png</textureNoFocus>
+			<width>424</width>
+			<height>960</height>
+			<dimColor>00ffffff</dimColor>
+			<animation effect="slide" time="70" end="-300,0" reversible="false">windowclose</animation>
+			<control>
+				<type>image</type>
+				<posX>28</posX>
+				<posY>27</posY>
+				<width>392</width>
+				<height>693</height>
+				<texture>Backslide.png</texture>
+				<colorDiffuse>fffffffff</colorDiffuse>
+				<visible>!Control.HasFocus(50)</visible>
+				<animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
+				<animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
+			</control>
+			<control>
+				<description>group element</description>
+				<type>group</type>
+				<animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
+				<animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
+				<visible>!Control.HasFocus(50)</visible>
+				<control>
+					<description>button group</description>
+					<type>group</type>
+					<posX>53</posX>
+					<posY>75</posY>
+					<width>320</width>
+					<layout>StackLayout(0, Vertical, true)</layout>
+					<visible>!Control.HasFocus(50)</visible>
+					<animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
+					<animation effect="slide" time="70" end="-300,0" reversible="false">hidden</animation>
+					<control>
+						<description>MovingPictures</description>
+						<id>96742</id>
+						<type>button</type>
+						<label>Moving Pictures</label>
+						<hyperlink>96742</hyperlink>
+						<onleft>50</onleft>
+						<onright>50</onright>
+						<onup>99999</onup>
+						<ondown>2</ondown>
+						<width>320</width>
+					</control>
+					<control>
+						<description>Force IMDb+</description>
+						<type>button</type>
+						<id>2</id>
+						<label>#IMDb.Translation.ForceIMDbPlus.Label...</label>
+						<onleft>50</onleft>
+						<onright>50</onright>
+						<onup>96742</onup>
+						<ondown>3</ondown>
+						<width>320</width>
+						<visible>string.equals(#IMDb.ForceIMDbPlus.Visible,true)</visible>
+					</control>
+					<control>
+						<description>Refresh Movies</description>
+						<type>button</type>
+						<id>3</id>
+						<label>-</label>
+						<onleft>50</onleft>
+						<onright>50</onright>
+						<onup>2</onup>
+						<ondown>4</ondown>
+						<width>320</width>
+					</control>
+					<control>
+						<description>IMDb+ Info</description>
+						<type>button</type>
+						<id>4</id>
+						<label>#IMDb.Translation.IMDbInfo.Label...</label>
+						<onleft>50</onleft>
+						<onright>50</onright>
+						<onup>3</onup>
+						<ondown>99998</ondown>
+						<width>320</width>
+					</control>
+					<control>
+						<description>MPEICONFIGURE:9d064213_0b4d_4cee_96a5_405812422b58</description>
+						<type>button</type>
+						<id>99998</id>
+						<label>#MPEI.Translation.Settings.Label</label>
+						<onup>4</onup>
+						<ondown>99999</ondown>
+						<onleft>50</onleft>
+						<width>320</width>
+						<visible>string.equals(#mpei.9d064213_0b4d_4cee_96a5_405812422b58.isinstalled,true)</visible>
+					</control>
+					<control>
+						<description>MPEIUPDATE:9d064213_0b4d_4cee_96a5_405812422b58</description>
+						<type>button</type>
+						<id>99999</id>
+						<label>#MPEI.Translation.UpdateAvailable.Label</label>
+						<onup>99998</onup>
+						<ondown>96742</ondown>
+						<onleft>50</onleft>
+						<width>320</width>
+						<visible>string.equals(#mpei.9d064213_0b4d_4cee_96a5_405812422b58.haveupdate,true)</visible>
+					</control>
+				</control>
+				<control>
+					<id>0</id>
+					<description>Last Scraper Update Time Label</description>
+					<label>#IMDb.Translation.LastScraperUpdate.Label</label>
+					<type>label</type>
+					<font>font10</font>
+					<posX>76</posX>
+					<posY>656</posY>
+					<textcolor>ffffffff</textcolor>
+				</control>
+				<control>
+					<id>0</id>
+					<description>Last Scraper Update Time</description>
+					<label>#IMDb.Scraper.LastUpdated</label>
+					<type>label</type>
+					<font>font10</font>
+					<posX>76</posX>
+					<posY>683</posY>
+				</control>
+			</control>
+		</control>
+		<control>
+			<description>Item Count Label</description>
+			<type>label</type>
+			<label>#IMDb.Movie.Refresh.Status</label>
+			<id>0</id>
+			<width>320</width>
+			<posX>1328</posX>
+			<posY>2</posY>
+			<align>right</align>
+			<font>font10</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>string.equals(#IMDb.Movie.Refresh.Active,true)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Progress Indicator Animation</description>
+			<type>animation</type>
+			<id>13</id>
+			<posX>68</posX>
+			<posY>386</posY>
+			<width>102</width>
+			<height>102</height>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<visible>string.equals(#IMDb.Movie.Refresh.Active,true)</visible>
+			<textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
+			<Duration>0:0:01.5</Duration>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		<control>
+			<description>MPEIUPDATE:9d064213_0b4d_4cee_96a5_405812422b58</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>64</posX>
+			<posY>384</posY>
+			<width>123</width>
+			<height>130</height>
+			<texture>extension_update.png</texture>
+			<visible>string.equals(#mpei.9d064213_0b4d_4cee_96a5_405812422b58.haveupdate,true)</visible>
+		</control>
+	</controls>
+</window>
