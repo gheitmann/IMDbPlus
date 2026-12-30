@@ -35,16 +35,16 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Common.Utils">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Common.Utils.dll</HintPath>
+      <HintPath>..\Externals\Common.Utils.dll</HintPath>
     </Reference>
     <Reference Include="Core">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Core.dll</HintPath>
+      <HintPath>..\Externals\Core.dll</HintPath>
     </Reference>
     <Reference Include="Cornerstone">
       <HintPath>..\Externals\Cornerstone.dll</HintPath>
     </Reference>
     <Reference Include="Dialogs">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows\Dialogs.dll</HintPath>
+      <HintPath>..\Externals\Dialogs.dll</HintPath>
     </Reference>
     <Reference Include="MovingPictures">
       <HintPath>..\Externals\MovingPictures.dll</HintPath>
@@ -66,7 +66,7 @@
     <Reference Include="System.Data" />
     <Reference Include="System.Xml" />
     <Reference Include="Utils">
-      <HintPath>C:\Program Files\Team MediaPortal\MediaPortal\Utils.dll</HintPath>
+      <HintPath>..\Externals\Utils.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>
