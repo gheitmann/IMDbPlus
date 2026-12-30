@@ -658,6 +658,8 @@ namespace IMDb
         {
             Thread updateThread = new Thread(delegate(object obj)
             {
+                try
+                {
                 Logger.Info("Checking for scraper update");
 
                 string localFile = GetTempFilename();
@@ -727,6 +729,11 @@ namespace IMDb
                     catch { }
                 }
 
+                }
+                catch (Exception ex)
+                {
+                    Logger.Error("Automatic update check failed: {0}", ex.Message);
+                }
             })
             {
                 IsBackground = true,
