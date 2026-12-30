@@ -19,7 +19,7 @@
 		<control>
 			<description>Text Header</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>90</posX>
 			<posY>40</posY>
 			<label>#IMDb.Translation.ScraperOptionsTitle.Label</label>
@@ -30,7 +30,7 @@
 		<control>
 			<description>Plugin Logo</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>0</posX>
 			<posY>750</posY>
 			<width>345</width>
@@ -84,7 +84,7 @@
 		<control>
 			<description>Settings Counter</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1830</posX>
 			<posY>488</posY>
 			<label>#itemtext</label>
@@ -275,7 +275,7 @@
 		<control>
 			<description>MPEIUPDATE:9d064213_0b4d_4cee_96a5_405812422b58</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>90</posX>
 			<posY>540</posY>
 			<width>172</width>
