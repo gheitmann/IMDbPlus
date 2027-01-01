@@ -1,5 +1,13 @@
 # IMDbPlus
 
+## Original project
+
+- Original repository: https://github.com/RoChess/IMDbPlus
+- Original author(s): RoChess
+- Licence: GNU General Public License v3.0 (see LICENSE).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 IMDb+ scraper for MediaPortal 1.39 / Moving Pictures (x86 + x64)
 
 Ported to **MediaPortal 1.39** and built for **x86 and x64**. The plugin assembly
